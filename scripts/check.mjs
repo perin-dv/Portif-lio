@@ -1,3 +1,5 @@
+import { prepareMedia } from './prepare-media.mjs';
+prepareMedia();
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 

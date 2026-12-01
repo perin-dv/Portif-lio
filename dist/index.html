@@ -26,6 +26,11 @@
       <a href="#audiovisual">Audiovisual</a>
       <a class="nav-contact" href="#contato">Contato</a>
     </nav>
+    <div class="language-switcher" role="group" aria-label="Language / Idioma / 言語">
+      <button type="button" data-lang="pt" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#009c3b"/><path d="M2 20 20 7 38 20 20 33Z" fill="#ffdf00"/><circle cx="20" cy="20" r="8" fill="#002776"/><path d="M12.7 18c6-1 11 2 14.5 5" fill="none" stroke="#fff" stroke-width="1.7"/></svg></button>
+      <button type="button" data-lang="en" aria-label="English" title="English" aria-pressed="false"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#fff"/><path d="M0 1.5H40M0 7.6H40M0 13.8H40M0 20H40M0 26.2H40M0 32.4H40M0 38.5H40" stroke="#b22234" stroke-width="3.1"/><rect width="22" height="22" fill="#3c3b6e"/><path d="M3 4h1m5 0h1m5 0h1m3 0h1M5 9h1m5 0h1m5 0h1M3 14h1m5 0h1m5 0h1m3 0h1M5 19h1m5 0h1m5 0h1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+      <button type="button" data-lang="ja" aria-label="日本語" title="日本語" aria-pressed="false"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#fff"/><circle cx="20" cy="20" r="11" fill="#bc002d"/></svg></button>
+    </div>
   </header>
 
   <main id="principal">
@@ -441,6 +446,7 @@
     <p class="media-player-note">O conteúdo é carregado somente quando você escolhe assistir.</p>
     <a id="media-player-fallback" class="media-player-fallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Abrir vídeo em nova aba ↗</a>
   </dialog>
+  <script src="languages.js" defer></script>
   <script src="media.js" defer></script>
 </body>
 </html>

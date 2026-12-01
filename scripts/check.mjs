@@ -13,7 +13,7 @@ for (const match of html.matchAll(/href="#([^"]+)"/g)) {
 }
 
 for (const match of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
-  if (/^(https?:|mailto:|data:)/.test(match[1])) continue;
+  if (/^(https?:|mailto:|tel:|data:)/.test(match[1])) continue;
   if (!existsSync(fileURLToPath(new URL(match[1], root)))) throw new Error(`Arquivo ausente: ${match[1]}`);
 }
 

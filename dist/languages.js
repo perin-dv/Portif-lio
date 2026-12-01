@@ -1,5 +1,41 @@
 /* Local translations; no network or translation service. */
 const dictionary = {
+  "PUBLICIDADE • JAPÃO": {
+    "en": "ADVERTISING • JAPAN",
+    "ja": "広告・日本"
+  },
+  "Ishida — Siena Flap Backpack": {
+    "en": "Ishida — Siena Flap Backpack",
+    "ja": "Ishida — Siena Flap Backpack"
+  },
+  "Anúncio vertical em japonês com foco no produto, ritmo comercial e narrativa visual.": {
+    "en": "Japanese vertical product ad with commercial pacing and visual storytelling.",
+    "ja": "商品紹介を中心とした日本語の縦型広告。テンポと映像表現を重視。"
+  },
+  "TURISMO • JAPONÊS": {
+    "en": "TOURISM • JAPANESE",
+    "ja": "観光・日本語"
+  },
+  "Guam — turismo": {
+    "en": "Guam — tourism",
+    "ja": "グアム — 観光"
+  },
+  "Criativo turístico em japonês com paisagens, experiências e montagem promocional.": {
+    "en": "Japanese travel creative featuring landscapes, experiences and promotional editing.",
+    "ja": "風景と体験を紹介する日本語の観光プロモーション映像。"
+  },
+  "UGC • INGLÊS": {
+    "en": "UGC • ENGLISH",
+    "ja": "UGC・英語"
+  },
+  "UGC — aventura ao ar livre": {
+    "en": "UGC — outdoor adventure",
+    "ja": "UGC — アウトドアアドベンチャー"
+  },
+  "Conteúdo vertical em inglês com narrativa de aventura e linguagem de redes sociais.": {
+    "en": "English vertical content with outdoor storytelling and social-media pacing.",
+    "ja": "アウトドアのストーリーをSNS向けに編集した英語の縦型映像。"
+  },
   "Guilherme Perin — Sistemas, IA, Automação & Audiovisual": {
     "en": "Guilherme Perin — Software, AI, Automation & Audiovisual",
     "ja": "Guilherme Perin — ソフトウェア・AI・自動化・映像制作"

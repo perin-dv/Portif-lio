@@ -869,6 +869,52 @@ const dictionary = {
     "ja": "Kizuna — バーチャルプレゼンター"
   }
 };
+Object.assign(dictionary, {
+  "Meu currículo": {
+    "en": "My resume",
+    "ja": "職務経歴書"
+  },
+  "em dois idiomas.": {
+    "en": "in two languages.",
+    "ja": "2つの言語で。"
+  },
+  "Software, IA, automação e audiovisual em duas versões atualizadas.": {
+    "en": "Software, AI, automation and audiovisual production in two updated versions.",
+    "ja": "ソフトウェア、AI、自動化、映像制作の最新職務経歴書（2言語）。"
+  },
+  "PORTUGUÊS · BRASIL": {
+    "en": "PORTUGUESE · BRAZIL",
+    "ja": "ポルトガル語・ブラジル"
+  },
+  "ENGLISH · INTERNATIONAL": {
+    "en": "ENGLISH · INTERNATIONAL",
+    "ja": "英語・国際"
+  },
+  "Currículo em português": {
+    "en": "Portuguese resume",
+    "ja": "ポルトガル語の職務経歴書"
+  },
+  "Currículo em inglês": {
+    "en": "English resume",
+    "ja": "英語の職務経歴書"
+  },
+  "Versão completa em português para oportunidades nacionais. PDF · 1 página.": {
+    "en": "Complete Portuguese version for opportunities in Brazil. PDF · 1 page.",
+    "ja": "ブラジル国内向けのポルトガル語版。PDF・1ページ。"
+  },
+  "Versão completa em inglês para oportunidades internacionais. PDF · 1 página.": {
+    "en": "Complete English version for international opportunities. PDF · 1 page.",
+    "ja": "海外の求人向けの英語版。PDF・1ページ。"
+  },
+  "Abrir PDF em português": {
+    "en": "Open Portuguese PDF",
+    "ja": "ポルトガル語PDFを開く"
+  },
+  "Abrir PDF em inglês": {
+    "en": "Open English PDF",
+    "ja": "英語PDFを開く"
+  }
+});
 const textNodes=[];
 const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){

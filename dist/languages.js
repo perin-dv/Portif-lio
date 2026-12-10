@@ -1093,6 +1093,7 @@ Object.assign(dictionary, {
     "ja": "Guilherme Perin — AI映像・VFX"
   }
 });
+Object.assign(dictionary, {"Áreas de atuação":{"en":"Areas of expertise","ja":"専門分野"},"Currículos":{"en":"Resumes","ja":"職務経歴書"}});
 const textNodes=[];
 const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){

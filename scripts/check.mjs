@@ -40,3 +40,16 @@ if (/R\$\s*4|Projetos a partir de/i.test(html)) {
 }
 
 console.log('Conteúdo, CTA, navegação, cases e referências locais verificados.');
+
+for (const filename of ['weddings.html','ai-cinema.html']) {
+  const page = readFileSync(new URL(filename, root), 'utf8');
+  const pageIds = [...page.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  if(new Set(pageIds).size!==pageIds.length) throw new Error('IDs duplicados: '+filename);
+  for(const m of page.matchAll(/href="#([^"]+)"/g)) if(!pageIds.includes(m[1])) throw new Error('Âncora ausente: '+filename+' '+m[1]);
+  for(const m of page.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)){
+    if(/^(https?:|mailto:|tel:|data:)/.test(m[1]))continue;
+    if(!existsSync(fileURLToPath(new URL(m[1],root))))throw new Error('Arquivo ausente: '+filename+' '+m[1]);
+  }
+  if(!page.includes('media-player-dialog')||!page.includes('languages.js')||!page.includes('mailto:'))throw new Error('Página comercial incompleta: '+filename);
+}
+console.log('Páginas comerciais e referências verificadas.');

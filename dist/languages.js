@@ -1094,6 +1094,7 @@ Object.assign(dictionary, {
   }
 });
 Object.assign(dictionary, {"Áreas de atuação":{"en":"Areas of expertise","ja":"専門分野"},"Currículos":{"en":"Resumes","ja":"職務経歴書"}});
+Object.assign(dictionary, {"Guilherme Perin — Tecnologia":{"en":"Guilherme Perin — Technology","ja":"Guilherme Perin — テクノロジー"},"Alguns filmes completos estão disponíveis mediante solicitação. Entre em contato para assistir às amostras.":{"en":"Some full films are available on request. Contact me to view samples.","ja":"一部の映像はご要望に応じてご覧いただけます。サンプル視聴についてはお問い合わせください。"},"Cleverson & Nara — capa editorial":{"en":"Cleverson & Nara — editorial cover","ja":"Cleverson & Nara — 作品カバー"}});
 const textNodes=[];
 const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){

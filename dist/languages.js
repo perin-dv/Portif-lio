@@ -915,6 +915,184 @@ Object.assign(dictionary, {
     "ja": "英語PDFを開く"
   }
 });
+Object.assign(dictionary, {
+  "Casamentos & Eventos": {
+    "en": "Weddings & Events",
+    "ja": "結婚式・イベント"
+  },
+  "Teasers, filmes e pós-produção remota para videomakers e produtoras.": {
+    "en": "Trailers, films and remote post-production for filmmakers and studios.",
+    "ja": "映像制作者・制作会社向けの予告編、イベント映像、リモート編集。"
+  },
+  "Cinema com IA & VFX": {
+    "en": "AI Cinema & VFX",
+    "ja": "AI映像・VFX"
+  },
+  "Produção generativa, comerciais, narrativa e efeitos cinematográficos.": {
+    "en": "Generative production, commercials, storytelling and cinematic effects.",
+    "ja": "生成AI映像、広告、ストーリーテリング、映画的な映像効果。"
+  },
+  "Software & Automação": {
+    "en": "Software & Automation",
+    "ja": "ソフトウェア・自動化"
+  },
+  "Aplicativos, sistemas, inteligência artificial e cases de tecnologia.": {
+    "en": "Applications, software, AI and technology case studies.",
+    "ja": "アプリ、システム、AI、技術開発事例。"
+  },
+  "Explorar área": {
+    "en": "Explore work",
+    "ja": "作品を見る"
+  },
+  "ESCOLHA SUA ÁREA": {
+    "en": "EXPLORE MY WORK",
+    "ja": "分野を選ぶ"
+  },
+  "Três formas de criar.": {
+    "en": "Three ways to create.",
+    "ja": "3つの制作分野。"
+  },
+  "Ver casamentos": {
+    "en": "View wedding films",
+    "ja": "結婚式映像を見る"
+  },
+  "Ver cinema com IA": {
+    "en": "View AI cinema",
+    "ja": "AI映像を見る"
+  },
+  "Início": {
+    "en": "Home",
+    "ja": "ホーム"
+  },
+  "Casamentos": {
+    "en": "Weddings",
+    "ja": "結婚式"
+  },
+  "Cinema com IA": {
+    "en": "AI Cinema",
+    "ja": "AI映像"
+  },
+  "Tecnologia": {
+    "en": "Technology",
+    "ja": "テクノロジー"
+  },
+  "PÓS-PRODUÇÃO REMOTA • BRASIL & INTERNACIONAL": {
+    "en": "REMOTE POST-PRODUCTION • BRAZIL & WORLDWIDE",
+    "ja": "リモート編集・ブラジルおよび海外"
+  },
+  "Histórias que merecem ser revividas.": {
+    "en": "Stories worth reliving.",
+    "ja": "何度でも見返したくなる物語。"
+  },
+  "Edição de casamentos e eventos para profissionais que buscam uma parceria de pós-produção, com narrativa, ritmo e respeito à identidade de cada filme.": {
+    "en": "Wedding and event editing for filmmakers seeking a post-production partner, with storytelling, pacing and respect for each film's creative identity.",
+    "ja": "映像制作者のための結婚式・イベント編集。物語性、テンポ、作品ごとの個性を大切にしたパートナーシップ。"
+  },
+  "Conversar sobre parceria": {
+    "en": "Discuss a collaboration",
+    "ja": "パートナーシップの相談"
+  },
+  "Filmes e eventos selecionados": {
+    "en": "Selected films and events",
+    "ja": "厳選した映像作品"
+  },
+  "Teasers & Highlights": {
+    "en": "Trailers & Highlights",
+    "ja": "予告編・ハイライト"
+  },
+  "Montagem curta com ritmo, emoção e seleção de momentos.": {
+    "en": "Short edits focused on pacing, emotion and key moments.",
+    "ja": "テンポと感情を重視した短編編集。"
+  },
+  "Filmes de casamento": {
+    "en": "Wedding films",
+    "ja": "結婚式映像"
+  },
+  "Narrativa completa, montagem musical e acabamento audiovisual.": {
+    "en": "Full storytelling, music editing and audiovisual finishing.",
+    "ja": "ストーリー構成、音楽編集、映像の仕上げ。"
+  },
+  "Parceria white-label": {
+    "en": "White-label collaboration",
+    "ja": "ホワイトラベル編集"
+  },
+  "Pós-produção remota alinhada ao estilo da sua produtora.": {
+    "en": "Remote post-production aligned with your studio's style.",
+    "ja": "制作会社のスタイルに合わせたリモート編集。"
+  },
+  "PRODUÇÃO VISUAL • IA GENERATIVA • EDIÇÃO": {
+    "en": "VISUAL PRODUCTION • GENERATIVE AI • EDITING",
+    "ja": "映像制作・生成AI・編集"
+  },
+  "Da imaginação para a tela.": {
+    "en": "From imagination to the screen.",
+    "ja": "想像からスクリーンへ。"
+  },
+  "Produção audiovisual que combina inteligência artificial, direção de cena, edição e narrativa. Para marcas, produtoras e criadores que desejam explorar novas possibilidades visuais.": {
+    "en": "Audiovisual production combining AI, scene direction, editing and storytelling. For brands, studios and creators exploring new visual possibilities.",
+    "ja": "AI、演出、編集、ストーリーテリングを組み合わせた映像制作。ブランド、制作会社、クリエイターの新しい表現を支援します。"
+  },
+  "Conversar sobre um projeto": {
+    "en": "Discuss a project",
+    "ja": "プロジェクトの相談"
+  },
+  "Produções selecionadas": {
+    "en": "Selected productions",
+    "ja": "厳選した制作事例"
+  },
+  "Publicidade & UGC": {
+    "en": "Advertising & UGC",
+    "ja": "広告・UGC"
+  },
+  "Vídeos comerciais, personagens virtuais e criativos sociais.": {
+    "en": "Commercial videos, virtual characters and social creatives.",
+    "ja": "広告動画、バーチャルキャラクター、SNS向け映像。"
+  },
+  "Cinema generativo": {
+    "en": "Generative cinema",
+    "ja": "生成AI映像"
+  },
+  "Direção visual, cenas originais e narrativas com IA.": {
+    "en": "Visual direction, original scenes and AI-assisted storytelling.",
+    "ja": "映像演出、オリジナルシーン、AIを活用した物語。"
+  },
+  "Efeitos & composição": {
+    "en": "Effects & compositing",
+    "ja": "映像効果・合成"
+  },
+  "Exploração de efeitos e integração visual de acordo com o briefing.": {
+    "en": "Exploration of effects and visual integration based on the brief.",
+    "ja": "企画に応じた映像効果と合成表現。"
+  },
+  "Ver trabalhos": {
+    "en": "View work",
+    "ja": "作品を見る"
+  },
+  "Como posso ajudar": {
+    "en": "How I can help",
+    "ja": "提供サービス"
+  },
+  "Vamos conversar sobre seu projeto.": {
+    "en": "Let's discuss your project.",
+    "ja": "プロジェクトについてご相談ください。"
+  },
+  "Envie seu briefing, referências e prazo. Podemos definir juntos o escopo e o orçamento.": {
+    "en": "Share your brief, references and deadline. We can define the scope and budget together.",
+    "ja": "企画内容、参考資料、納期をお知らせください。作業範囲と見積もりをご相談いただけます。"
+  },
+  "Voltar ao portfólio completo": {
+    "en": "Back to full portfolio",
+    "ja": "ポートフォリオ全体へ"
+  },
+  "Guilherme Perin — Casamentos & Eventos": {
+    "en": "Guilherme Perin — Weddings & Events",
+    "ja": "Guilherme Perin — 結婚式・イベント"
+  },
+  "Guilherme Perin — Cinema com IA & VFX": {
+    "en": "Guilherme Perin — AI Cinema & VFX",
+    "ja": "Guilherme Perin — AI映像・VFX"
+  }
+});
 const textNodes=[];
 const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){
@@ -947,6 +1125,7 @@ function changeLanguage(lang,remember=false){
  for(const {node,original,key} of textNodes)node.nodeValue=lang==="pt"?original:original.replace(key,dictionary[key][lang]);
  for(const {el,attr,original} of attributes)el.setAttribute(attr,lang==="pt"?original:dictionary[original][lang]);
  document.querySelectorAll("[data-lang]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===lang)));
+ document.querySelectorAll("a[data-keep-lang]").forEach(link=>{const url=new URL(link.getAttribute("href"),location.href);if(url.origin===location.origin){url.searchParams.set("lang",lang);link.href=url.href;}});
  if(remember){try{localStorage.setItem("portfolio-language",lang);}catch{};const url=new URL(location.href);url.searchParams.set("lang",lang);history.replaceState(null,"",url);}
 }
 document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>changeLanguage(button.dataset.lang,true)));

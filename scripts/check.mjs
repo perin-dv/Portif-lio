@@ -82,3 +82,8 @@ for(const filename of ['classic.html','weddings.html','ai-cinema.html','technolo
   }
 }
 console.log('Entrada PERIN, scripts e assinaturas dos arquivos de mídia verificados.');
+
+const hdCovers=['julia-mayke','julia-ayalla','vanessa-pablo','nainara-nicole'];
+for(const name of hdCovers){const path='assets/'+name+'-hd.webp';const bytes=readFileSync(new URL(path,root));if(bytes.length<20000||bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WEBP')throw new Error('Capa HD inválida: '+path);if(!chooser.includes(path.replace('assets/',''))||!readFileSync(new URL('weddings.html',root),'utf8').includes(path))throw new Error('Capa HD não integrada: '+path);}
+for(const key of ['takedream','temnaloja','stella','amazonclip','perinjobs'])if(!chooser.includes('"'+key+'":'))throw new Error('Case ausente no PERIN: '+key);
+console.log('Capas HD e cinco casos originais integrados ao PERIN.');

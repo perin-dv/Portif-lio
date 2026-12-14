@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = new URL('../dist/', import.meta.url);
-const html = readFileSync(new URL('index.html', root), 'utf8');
+const html = readFileSync(new URL('classic.html', root), 'utf8');
 const normalized = html.toLocaleLowerCase('pt-BR');
 
 const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
@@ -14,7 +14,7 @@ for (const match of html.matchAll(/href="#([^"]+)"/g)) {
   if (!ids.includes(match[1])) throw new Error(`Âncora ausente: ${match[1]}`);
 }
 
-for (const match of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
+for (const match of html.matchAll(/(?:href|src|data-poster|data-video)="([^"#]+)"/g)) {
   if (/^(https?:|mailto:|tel:|data:)/.test(match[1])) continue;
   if (!existsSync(fileURLToPath(new URL(match[1], root)))) throw new Error(`Arquivo ausente: ${match[1]}`);
 }
@@ -46,7 +46,7 @@ for (const filename of ['weddings.html','ai-cinema.html','technology.html']) {
   const pageIds = [...page.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   if(new Set(pageIds).size!==pageIds.length) throw new Error('IDs duplicados: '+filename);
   for(const m of page.matchAll(/href="#([^"]+)"/g)) if(!pageIds.includes(m[1])) throw new Error('Âncora ausente: '+filename+' '+m[1]);
-  for(const m of page.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)){
+  for(const m of page.matchAll(/(?:href|src|data-poster|data-video)="([^"#]+)(?:#[^"]*)?"/g)){
     if(/^(https?:|mailto:|tel:|data:)/.test(m[1]))continue;
     if(!existsSync(fileURLToPath(new URL(m[1],root))))throw new Error('Arquivo ausente: '+filename+' '+m[1]);
   }
@@ -54,8 +54,8 @@ for (const filename of ['weddings.html','ai-cinema.html','technology.html']) {
 }
 console.log('Páginas comerciais e referências verificadas.');
 
-const expectedNav = ['index.html','weddings.html','ai-cinema.html','technology.html','index.html#curriculos','index.html#contato'];
-for(const filename of ['index.html','weddings.html','ai-cinema.html','technology.html']){
+const expectedNav = ['classic.html','weddings.html','ai-cinema.html','technology.html','classic.html#curriculos','classic.html#contato'];
+for(const filename of ['classic.html','weddings.html','ai-cinema.html','technology.html']){
   const page=readFileSync(new URL(filename,root),'utf8');
   const nav=page.match(/<nav aria-label="Navegação principal">([\s\S]*?)<\/nav>/)?.[1]||'';
   const links=[...nav.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
@@ -67,3 +67,18 @@ for(const filename of ['index.html','weddings.html','ai-cinema.html','technology
   }
 }
 console.log('Menu unificado e imagens locais validados.');
+
+const chooser=readFileSync(new URL('index.html',root),'utf8');
+if(!chooser.includes('enterRetro()')||!chooser.includes('classic.html')||!chooser.includes('PIXEL FM')||!chooser.includes('weddingFilms'))throw new Error('Seletor ou aplicativos ausentes.');
+for(const m of chooser.matchAll(/<script>([\s\S]*?)<\/script>/g)){new Function(m[1]);}
+for(const filename of ['classic.html','weddings.html','ai-cinema.html','technology.html']){
+  const page=readFileSync(new URL(filename,root),'utf8');
+  for(const m of page.matchAll(/(?:src|data-poster)="(assets\/[^"#]+)"/g)){
+    const bytes=readFileSync(new URL(m[1],root));
+    if(bytes.length<12)throw new Error('Imagem vazia: '+m[1]);
+    if(m[1].endsWith('.webp')&&(bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WEBP'))throw new Error('WebP inválido: '+m[1]);
+    if(m[1].endsWith('.png')&&bytes.toString('hex',0,8)!=='89504e470d0a1a0a')throw new Error('PNG inválido: '+m[1]);
+    if(/\.jpe?g$/i.test(m[1])&&bytes.toString('hex',0,2)!=='ffd8')throw new Error('JPEG inválido: '+m[1]);
+  }
+}
+console.log('Entrada PERIN, scripts e assinaturas dos arquivos de mídia verificados.');

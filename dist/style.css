@@ -152,3 +152,90 @@ html[lang="ja"] .hero h1{font-size:clamp(42px,5vw,76px);line-height:1.25;letter-
 html[lang="ja"] h2{line-height:1.3;letter-spacing:-.03em}
 @media(max-width:1000px){.site-header{gap:12px}nav{gap:12px;font-size:12px}}
 @media(max-width:760px){.site-header{align-items:center;gap:8px;padding:13px 14px}.language-switcher{gap:4px}.language-switcher button{width:32px;height:32px}}
+
+/* Commercial pathways — existing visual language, isolated from technical cases. */
+.commercial-entry{padding-top:48px;padding-bottom:36px}
+.commercial-entry-heading{margin-bottom:24px}
+.commercial-entry-heading h2,.commercial-section-head h2,.commercial-services h2{font-size:clamp(32px,4.5vw,58px)}
+.commercial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.commercial-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface);transition:transform .2s,border-color .2s}
+.commercial-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.commercial-card.warm{border-color:#533c2b;background:#17110e}.commercial-card.warm:hover{border-color:var(--warm)}
+.commercial-card.violet{border-color:#3a3155}
+.commercial-card-image{aspect-ratio:16/9;position:relative;background:#0a0d15;overflow:hidden}
+.commercial-card-image img{width:100%;height:100%;object-fit:cover;display:block}
+.commercial-card-image span{position:absolute;left:14px;top:14px;background:#070a11df;border:1px solid #ffffff36;border-radius:99px;padding:4px 10px;font-size:12px}
+.commercial-card-copy{padding:24px;display:flex;flex:1;flex-direction:column}
+.commercial-card-copy h3{font-size:24px}.commercial-card-copy p{color:var(--muted);font-size:14px;flex:1}.commercial-card-copy strong{color:var(--accent);font-size:13px}
+.commercial-card.warm strong,.warm-link{color:var(--warm)}.commercial-card.violet strong{color:#c1afff}
+.commercial-page .commercial-hero{padding:86px 0 72px;background:radial-gradient(ellipse at 85% 20%,#40305544,transparent 65%);border-bottom:1px solid var(--line)}
+.commercial-page.weddings .commercial-hero{background:radial-gradient(ellipse at 85% 20%,#6c432b44,transparent 65%),#100c0a}
+.commercial-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.commercial-hero h1{font:700 clamp(44px,6vw,86px)/1.05 Manrope,sans-serif;letter-spacing:-.055em;margin:0}
+.commercial-page.weddings .commercial-hero h1{font:400 clamp(44px,6vw,86px)/1.02 Georgia,serif;letter-spacing:-.04em;color:#f3e2d0}
+.commercial-hero-media{margin:0;border:1px solid #ffffff25;border-radius:24px;overflow:hidden;background:#0b0b10;aspect-ratio:16/11;box-shadow:var(--shadow)}
+.commercial-hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+.commercial-page.weddings .button.primary{background:#d8b48a;color:#21150f;box-shadow:none}
+.commercial-section-head{margin-bottom:32px}.commercial-services h2{margin-bottom:28px}
+.commercial-services article{padding:26px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius)}
+.commercial-services article h3{font-size:23px}.commercial-services article p{color:var(--muted);margin-bottom:0}
+.commercial-page .commercial-work .section{padding-top:72px;padding-bottom:72px}
+@media(max-width:900px){.commercial-hero-grid{grid-template-columns:1fr;gap:30px}.commercial-hero-media{aspect-ratio:16/9}.commercial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.commercial-grid{grid-template-columns:1fr}.commercial-entry{padding-top:32px}.commercial-page .commercial-hero{padding:48px 0 40px}.commercial-card-copy{padding:20px}.commercial-page .commercial-work .section{padding-top:48px;padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){.commercial-card{transition:none}}
+
+/* V2 — editorial portfolio, image-led navigation and restrained interactive lighting. */
+@property --portfolio-angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+@keyframes portfolio-edge { to { --portfolio-angle:360deg; } }
+.portfolio-hero{min-height:0;padding:clamp(48px,6vw,88px) 0 0}
+.portfolio-hero .hero-inner{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.portfolio-hero h1{font-size:clamp(45px,5.2vw,78px);line-height:1.04;letter-spacing:-.06em}
+.portfolio-hero .hero-lead{font-size:clamp(15px,1.35vw,18px);margin:24px 0;max-width:58ch}
+.portfolio-hero .hero-proof{margin-top:26px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.portfolio-hero .hero-proof span{padding:10px 12px}
+.portfolio-hero .hero-index{margin-top:42px}
+.hero-showcase{padding:0;min-width:0}
+.hero-showcase .commercial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hero-showcase .commercial-card{position:relative;isolation:isolate;display:flex;justify-content:flex-end;min-height:255px;border-radius:20px;box-shadow:0 14px 45px #0005}
+.hero-showcase .commercial-card.warm{grid-column:1/-1;min-height:320px}
+.hero-showcase .commercial-card-image{position:absolute;inset:0;aspect-ratio:auto;z-index:-1}
+.hero-showcase .commercial-card-image img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.9)}
+.hero-showcase .commercial-card-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#080a110d 4%,#080a1155 35%,#080a11f5 90%)}
+.hero-showcase .commercial-card.warm .commercial-card-image:after{background:linear-gradient(180deg,#0a07050a 5%,#0a07054a 38%,#100b09f2 95%)}
+.hero-showcase .commercial-card-image span{z-index:1;top:13px;left:13px;color:#fff;backdrop-filter:blur(8px)}
+.hero-showcase .commercial-card-copy{padding:22px;flex:0;position:relative;z-index:1}
+.hero-showcase .commercial-card-copy h3{color:#fff;font-size:clamp(19px,2.1vw,28px);letter-spacing:-.035em}
+.hero-showcase .commercial-card.warm h3{font:400 clamp(28px,3.3vw,42px)/1.12 Georgia,serif;color:#fff3e4}
+.hero-showcase .commercial-card-copy p{color:#e0e3ec;font-size:12px;margin:7px 0 12px;line-height:1.5}
+.hero-showcase .commercial-card-copy strong{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#f3f5fc;font-size:12px}
+.hero-showcase .commercial-card-copy strong b{display:grid;place-items:center;width:30px;height:30px;border:1px solid #ffffff55;border-radius:50%;font-size:17px;transition:transform .25s,background .25s}
+.hero-showcase .commercial-card.warm strong{color:#f3d8b6}
+.hero-showcase .commercial-card.violet strong{color:#d7c8ff}
+.hero-showcase .commercial-card.tech strong{color:#c5dcff}
+.hero-showcase .commercial-card.tech img{object-position:50% 15%}
+.technical-console-wrap{padding-top:0;padding-bottom:24px}.technical-console-wrap .hero-console{max-width:660px;transform:none;margin:0 auto}
+.commercial-card,.wedding-watch,.media-watch,.shot a,.button,.nav-contact{--edge-a:#7aa2ff;--edge-b:#63e6d3;--edge-c:#9d7cff;position:relative;isolation:isolate}
+.commercial-card.warm,.wedding-watch,.weddings .button{--edge-a:#c98f62;--edge-b:#f6dfba;--edge-c:#9b6543}
+.commercial-card.violet,.media-watch:not(.wedding-watch),.ai .button{--edge-a:#8d70df;--edge-b:#b7d7ff;--edge-c:#e0a8ff}
+.commercial-card:after,.wedding-watch:after,.media-watch:after,.shot a:after,.button:after,.nav-contact:after{content:"";position:absolute;inset:0;z-index:5;border-radius:inherit;padding:1.5px;pointer-events:none;opacity:0;background:conic-gradient(from var(--portfolio-angle),transparent 0deg,transparent 175deg,var(--edge-a) 220deg,var(--edge-b) 265deg,var(--edge-c) 310deg,transparent 360deg);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;transition:opacity .25s}
+.wedding-watch,.media-watch{border-radius:inherit;display:block}
+@media(hover:hover) and (pointer:fine){
+ .commercial-card:hover,.wedding-watch:hover,.media-watch:hover,.shot a:hover,.button:hover,.nav-contact:hover{box-shadow:0 10px 32px #0006,0 0 20px color-mix(in srgb,var(--edge-a) 18%,transparent)}
+ .commercial-card:hover:after,.wedding-watch:hover:after,.media-watch:hover:after,.shot a:hover:after,.button:hover:after,.nav-contact:hover:after{opacity:1;animation:portfolio-edge 3s linear infinite}
+ .hero-showcase .commercial-card:hover img{transform:scale(1.055);filter:saturate(1.06)}
+ .hero-showcase .commercial-card:hover strong b{transform:translate(2px,-2px);background:#ffffff22}
+}
+.commercial-card:focus-visible:after,.wedding-watch:focus-visible:after,.media-watch:focus-visible:after,.shot a:focus-visible:after,.button:focus-visible:after{opacity:1}
+.commercial-page .commercial-hero-media{aspect-ratio:16/10;position:relative;box-shadow:0 24px 80px #0008}
+.commercial-page .commercial-hero-media img{object-position:center;filter:saturate(.95)}
+@media(max-width:1050px){.portfolio-hero .hero-inner{grid-template-columns:1fr}.portfolio-hero .hero-copy{max-width:850px}.portfolio-hero .hero-proof{grid-template-columns:repeat(4,minmax(0,1fr))}.hero-showcase .commercial-card.warm{min-height:340px}.hero-showcase .commercial-card{min-height:270px}}
+@media(max-width:600px){.portfolio-hero{padding-top:38px}.portfolio-hero h1{font-size:clamp(40px,10vw,57px)}.portfolio-hero .hero-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-showcase .commercial-grid{grid-template-columns:1fr;gap:12px}.hero-showcase .commercial-card.warm,.hero-showcase .commercial-card{grid-column:1;min-height:245px}.hero-showcase .commercial-card.warm{min-height:280px}.hero-showcase .commercial-card-copy{padding:18px}.hero-showcase .commercial-card-copy h3{font-size:24px}.hero-showcase .commercial-card.warm h3{font-size:31px}.portfolio-hero .hero-index{margin-top:24px}}
+html[lang="ja"] .portfolio-hero h1{font-size:clamp(37px,4.5vw,64px);line-height:1.25;letter-spacing:-.03em}
+@media(prefers-reduced-motion:reduce){.commercial-card:after,.wedding-watch:after,.media-watch:after,.shot a:after,.button:after,.nav-contact:after{animation:none!important;transition:none!important}.hero-showcase .commercial-card img,.hero-showcase .commercial-card-copy strong b{transition:none!important}.hero-showcase .commercial-card:hover img{transform:none}}
+
+/* Consistent menu and stable local poster assets. */
+.site-header nav a[aria-current="page"]{color:#f2f6ff;text-decoration:underline;text-underline-offset:7px;text-decoration-color:#7aa2ff;text-decoration-thickness:1.5px}
+.portfolio-media-note{margin:0 0 24px;color:#bca99a;font-size:13px}
+.technology-page .commercial-hero-media img{object-fit:contain;background:#080b12}
+@media(max-width:1080px){.site-header{flex-wrap:wrap;gap:10px}.site-header nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;gap:10px 16px}.site-header .language-switcher{margin-left:auto}}
+@media(max-width:760px){.site-header nav{display:flex!important;font-size:11px;gap:7px 12px}.site-header .nav-contact{padding:5px 9px}.site-header .brand-copy small{font-size:9px}}
